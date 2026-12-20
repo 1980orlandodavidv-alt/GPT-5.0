@@ -1,0 +1,11 @@
+ID,Tarea,Responsable,Estado
+DSG-001,"Auditar código y repositorios","AT-001 / AT-002",Aprobada
+DSG-002,"Definir estructura de solución","AT-002",Pendiente
+DSG-003,"Preparar ambiente de desarrollo","AT-008",Pendiente
+DSG-004,"Diseñar modelo de datos","AT-005",Pendiente
+DSG-005,"Implementar identidad y RBAC","AT-003",Pendiente
+DSG-006,"Implementar ERP Foundation","AT-003 / AT-006",Pendiente
+DSG-007,"Implementar WMS Foundation","AT-003 / AT-007",Pendiente
+DSG-008,"Integración ERP-WMS","AT-002 / AT-003",Pendiente
+DSG-009,"Pruebas integrales","AT-009",Pendiente
+DSG-010,"Presentación de primera entrega","AT-001",Pendiente
