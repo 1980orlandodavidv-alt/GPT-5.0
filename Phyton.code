@@ -1,0 +1,34 @@
+DSG-CORE-INIT-001-Modelo-Prueba-1.zip
+  DSG-CORE-INIT-001/
+├── app/
+│   ├── __init__.py
+│   └── main.py
+├── scripts/
+│   ├── setup.sh
+│   ├── run.sh
+│   └── test.sh
+├── tests/
+│   └── test_core.py
+├── data/
+├── README.md
+└── .gitignore
+    # Crear estructura
+./scripts/init-structure.sh
+
+# Verificar entorno
+./scripts/check-env.sh
+
+# Instalar dependencias
+./scripts/setup.sh
+
+# Ejecutar pruebas
+./scripts/test.sh
+
+# Iniciar API
+./scripts/run-api.sh
+
+# Iniciar PostgreSQL
+./scripts/db-up.sh
+
+# Respaldar base de datos
+./scripts/db-backup.sh
